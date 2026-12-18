@@ -11,7 +11,6 @@ find_package(tf2 REQUIRED)
 find_package(tf2_ros REQUIRED)
 find_package(tf2_geometry_msgs REQUIRED)
 find_package(pluginlib REQUIRED)
-find_package(nav2_lifecycle_manager REQUIRED)
 
 if(BUILD_TESTING)
   find_package(ament_cmake_gtest REQUIRED)
@@ -63,7 +62,7 @@ install(
 )
 
 if(BUILD_TESTING)
-  find_package(rclcpp_lifecycle REQUIRED)
+  find_package(nav2_lifecycle_manager REQUIRED)
 
   ament_add_gtest(test_ground_consistency_layer test/test_ground_consistency_layer.cpp)
 
